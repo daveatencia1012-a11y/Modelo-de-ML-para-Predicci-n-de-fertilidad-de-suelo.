@@ -2,6 +2,8 @@
 
 FertiIA es una aplicación en Python con una interfaz web de Streamlit que estima la clase de fertilidad de una muestra de suelo. Utiliza un modelo de aprendizaje automático **Random Forest**, entrenado con el CSV del proyecto.
 
+link: https://fertilidad-suelo.streamlit.app/.
+
 ## ¿Qué hace el programa?
 
 1. Carga automáticamente `dataset1.csv`, valida su contenido y entrena el modelo.
